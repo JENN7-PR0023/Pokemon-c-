@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Pokedex",
+    "slug": "pokemon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/pokemon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/pokemon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/pokemon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/pokemon.png"
+    }
+  }
+}
